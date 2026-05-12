@@ -1,0 +1,1 @@
+(function(){var k='openclaw.control.settings.v1';try{var s=JSON.parse(localStorage.getItem(k)||'{}');s.gatewayUrl="wss://openclaw-cloud.phanthy.com/ins_fulofm9lt/";localStorage.setItem(k,JSON.stringify(s));}catch(e){}})()
